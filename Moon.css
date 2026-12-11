@@ -1,0 +1,67 @@
+body {
+    background-color: rgb(0, 0, 0);
+}
+h1 {
+    color: whitesmoke;
+    font-size: 35px; 
+}
+p {
+    color: whitesmoke;
+    font-size: 20px;
+}
+/*Permite o índice mexer*/
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 20px;
+    height: 100vh;
+    z-index: 10;
+    background: transparent;
+    pointer-events: none;
+}
+/*Permite o índice ser transparente*/
+.index {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: rgba(34, 34, 34, 0.90);
+    transform: translateX(-200px);
+    transition: transform 0.3s ease;
+    pointer-events: auto;
+}
+
+/* Abrir índice */
+.sidebar:hover .index {
+    transform: translateX(0);
+    pointer-events: auto;
+}
+
+.index h2 {
+    color: white;
+}
+
+.links a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    padding: 12px 0;
+}
+
+.links a:hover {
+    color: white;
+    background-color: #444;
+}
+
+main {
+    padding: 30px;
+}
+
+section {
+    min-height: 100vh;
+    padding-top: 20px;
+}
